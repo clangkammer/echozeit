@@ -1,7 +1,8 @@
-# Echozeit
+# Echo Time
 
-Ein 2D-Kletter- und Fallenspiel im MRT.
+A 2D climbing and trap game set in MRI. Switch between T1 and T2, dodge image artifacts
+(N/2 ghosts, aliasing, Gibbs ringing, spike noise, zippers) and get Pia the proton out of the body.
 
-Spielen: https://clangkammer.github.io/echozeit/
+Play: https://clangkammer.github.io/echozeit/
 
-Schrift: Saira Condensed (OFL, siehe `fonts/OFL.txt`).
+Font: Saira Condensed (OFL, see `fonts/OFL.txt`).
